@@ -1,0 +1,15 @@
+Metric	Value	What It Means	Grade
+Mean Absolute Error (MAE)	₹11,907	Avg error per prediction	✅ Excellent
+Root Mean Squared Error (RMSE)	₹17,559	Penalizes large errors more	✅ Very Good
+R² Score (Accuracy for Regression)	0.9960	99.6% of price variance explained	🌟 Outstanding
+
+🧠 In regression, we don’t use Accuracy or F1 Score — those are for classification problems. Instead, we use R², MAE, MSE, and RMSE.
+
+📊 How to Interpret These:
+R² Score Range	Model Quality
+0.95 – 1.00	🌟 Excellent / Impressive
+0.85 – 0.95	✅ Good
+0.70 – 0.85	⚠️ Acceptable
+< 0.70	❌ Poor
+
+Your model’s R² = 0.9960 → Impressively Excellent
